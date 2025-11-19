@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portal Web</title>
+    <link rel="stylesheet" href="../css/normalize.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Staatliches&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/index.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a href="views/index.html">
+        <img class="header__logo" src="../img/logo.png" alt="logo" />
+      </a>
+    </header>
+    <nav class="navegacion">
+      <a class="nav__enlace nav__enlace--activo" href="index.html">Tienda</a>
+      <a class="nav__enlace" href="nosotros.html">Nosotros</a>
+    </nav>
+
+    <main class="contenedor">
+      <h1>Nuestros productos</h1>
+
+      <div class="grid">
+
+        <div class="producto">
+          <a href="producto.html">
+            <img  class="producto__img" src="../img/1.jpg" alt="vuejs" />
+            <div  class="producto__info">
+              <p  class="producto__nombre">VueJS</p>
+              <p  class="producto__precio">$25</p>
+            </div>
+          </a>
+        </div>
+
+        <div class="producto">
+          <a href="producto.html">
+            <img  class="producto__img" src="../img/2.jpg" alt="angular" />
+            <div  class="producto__info">
+              <p  class="producto__nombre">Angular</p>
+              <p  class="producto__precio">$22</p>
+            </div>
+          </a>
+        </div>
+
+        <div class="producto">
+          <a href="producto.html">
+            <img  class="producto__img" src="../img/3.jpg" alt="react" />
+            <div  class="producto__info">
+              <p  class="producto__nombre">React</p>
+              <p  class="producto__precio">$27</p>
+            </div>
+          </a>
+        </div>
+
+        <div class="producto">
+          <a href="producto.html">
+            <img  class="producto__img" src="../img/4.jpg" alt="redux" />
+            <div  class="producto__info">
+              <p  class="producto__nombre">Redux</p>
+              <p  class="producto__precio">$28</p>
+            </div>
+          </a>
+        </div>
+
+        <div class="producto">
+          <a href="producto.html">
+            <img  class="producto__img" src="../img/5.jpg" alt="node" />
+            <div  class="producto__info">
+              <p  class="producto__nombre">Node</p>
+              <p  class="producto__precio">$25</p>
+            </div>
+          </a>
+        </div>
+
+        <div class="producto">
+          <a href="producto.html">
+            <img  class="producto__img" src="../img/6.jpg" alt="sass" />
+            <div  class="producto__info">
+              <p  class="producto__nombre">Sass</p>
+              <p  class="producto__precio">$25</p>
+            </div>
+          </a>
+        </div>
+        <div class="producto">
+          <a href="producto.html">
+            <img  class="producto__img" src="../img/7.jpg" alt="html" />
+            <div  class="producto__info">
+              <p  class="producto__nombre">Html</p>
+              <p  class="producto__precio">$25</p>
+            </div>
+          </a>
+        </div>
+
+        <div class="producto">
+          <a href="producto.html">
+            <img  class="producto__img" src="../img/8.jpg" alt="github" />
+            <div  class="producto__info">
+              <p  class="producto__nombre">Github</p>
+              <p  class="producto__precio">$26</p>
+            </div>
+          </a>
+        </div>
+<div class="producto">
+          <a href="producto.html">
+            <img  class="producto__img" src="../img/9.jpg" alt="bulma" />
+            <div  class="producto__info">
+              <p  class="producto__nombre">Bulma</p>
+              <p  class="producto__precio">$27</p>
+            </div>
+          </a>
+        </div>
+
+        <div class="producto">
+          <a href="producto.html">
+            <img  class="producto__img" src="../img/10.jpg" alt="types" />
+            <div  class="producto__info">
+              <p  class="producto__nombre">Typescript</p>
+              <p  class="producto__precio">$27</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </main>
+    <footer class="footer">
+      <p class="footer__texto">
+        Todos los derechos reservados &copy;
+        <span id="year"></span> Desarrollado por Kat.
+      </p>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

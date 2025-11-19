@@ -1,0 +1,56 @@
+/* font-family: "Staatliches", sans-serif;*/
+:root {
+--azul_osc: #003654;
+--azul_medosc: #214b7a;
+--morado: #6267ab;
+--lila: #bb8ae3;
+--rosa: #ffb3ff;
+--blanco :white;
+--negro :black;
+--amarillo : #fdd282;
+
+--fuente_principal: 'Staatliches';
+}
+
+
+.grid{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 2rem;
+   
+}
+
+@media (min-width: 768px){
+
+ .grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+.contenedor{
+ width: 120rem;
+    margin: 0 auto;
+}
+}
+
+
+.producto{
+    background-color: var(--azul_osc);
+    padding: 1rem;
+}
+.producto__img{
+    width: 100%;
+    
+}
+.producto__nombre{
+    font-size: 3rem;
+}
+.producto__precio{
+    font-size: 1.8rem;
+    color: var(--amarillo);
+}
+
+.producto__nombre, .producto__precio{
+    font-family: var(--fuente_principal);
+    margin: 1rem;
+    text-align: center;
+}
