@@ -1,0 +1,70 @@
+:root {
+--azul_osc: #003654;
+--azul_medosc: #214b7a;
+--morado: #6267ab;
+--lila: #bb8ae3;
+--rosa: #ffb3ff;
+--blanco :white;
+--negro :black;
+--amarillo : #fdd282;
+
+--fuente_principal: 'Staatliches';
+}
+
+ .camisa{
+    display:grid;
+    column-gap: 2rem;
+     justify-items: center; /* horizontal */
+    align-items: center;   /* vertical */
+}
+
+
+.camisa__contenido p,.camisa__contenido {
+    font-size: 1.3rem;
+}
+
+
+.formulario{
+ display: grid;
+ grid-template-columns: repeat(2,1fr);
+ gap: 2rem;
+}
+.formulario__campo{
+    border-color: var(--azul_osc);
+    border-width: 0.5rem;
+    border-style: solid;
+    background-color: var(--azul_medosc);
+    color: var(--blanco);
+    text-align: center;
+    padding: 1rem;
+}
+
+.formulario__submit{
+    background-color: var(--amarillo);
+    font-size: 1.5rem;
+    padding: 1.5rem;
+    border: none;
+    font-family: var(--fuente_principal);
+    transition: font-size  .2s ease;
+    grid-column: 1/3; /*asigna casilla del 1 al 3 q ocupe*/
+}
+.formulario__submit:hover{
+    cursor: pointer;
+    background-color: var(--rosa);
+    font-size: 1.6rem;
+}
+
+
+
+
+@media (min-width: 768px){
+ .camisa{
+    grid-template-columns: repeat(2,1fr);
+}
+.camisa__contenido {
+    font-size: 1.5rem;
+}
+
+
+
+}
